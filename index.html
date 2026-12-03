@@ -833,10 +833,10 @@
     <span class="release-pill">SATK-2026.11.d</span>
   </div>
   <ul class="release-card-list">
-    <li>Installer 기반 설치 전환 1</li>
+    <li>Agentic Toolkit Installer 기반 설치 1</li>
     <li>새로운 스킬 1</li>
     <li>스킬 및 도구 개선 1</li>
-    <li>호환성 유의사항 1</li>
+    <li>호환성 관련 유의사항 1</li>
   </ul>
 </article>
 
@@ -846,10 +846,10 @@
     <span class="release-pill">MATK-2026.11.b</span>
   </div>
   <ul class="release-card-list">
-    <li>Installer 개선 1</li>
+    <li>Agentic Toolkit Installer 1</li>
     <li>새로운 스킬 3</li>
-    <li>개선된 스킬 5</li>
-    <li>호환성 유의사항 2</li>
+    <li>스킬 개선 5</li>
+    <li>호환성 관련 유의사항 2</li>
     <li>버그 수정 1</li>
   </ul>
 </article>
@@ -860,9 +860,8 @@
     <span class="release-pill">2026.11.05</span>
   </div>
   <ul class="release-card-list">
-    <li>Installer 대응 준비 1</li>
-    <li>개선된 스킬 4</li>
-    <li>호환성 유의사항 2</li>
+    <li>스킬 개선 4</li>
+    <li>호환성 관련 유의사항 2</li>
   </ul>
 </article>
 
@@ -903,7 +902,7 @@
       <div class="issue-grid">
         <article class="issue-card">
           <p class="issue-title">보안 취약점(CVE) 대응 의존성 업데이트</p>
-          <p class="issue-copy">알려진 보안 취약점(CVE)을 해결하기 위해 matlab-mcp-server가 사용하는 의존성을 업데이트했습니다.</p>
+          <p class="issue-copy">알려진 보안 취약점(CVE)을 해결하기 위해 의존성을 업데이트했습니다.</p>
         </article>
       </div>
     </div>
@@ -920,7 +919,7 @@
               <p class="section-kicker">Simulink Agentic Toolkit</p>
               <h2 id="simulink-title">simulink-agentic-toolkit <span class="version">SATK-2026.11.d</span></h2>
             </div>
-            <div class="section-counts" aria-label="simulink-agentic-toolkit 요약"><span class="count-chip">Installer 기반 설치 전환 1</span><span class="count-chip">새로운 스킬 1</span><span class="count-chip">스킬 및 도구 개선 1</span><span class="count-chip">호환성 유의사항 1</span></div>
+            <div class="section-counts" aria-label="simulink-agentic-toolkit 요약"><span class="count-chip">Agentic Toolkit Installer 기반 설치 1</span><span class="count-chip">새로운 스킬 1</span><span class="count-chip">스킬 및 도구 개선 1</span><span class="count-chip">호환성 관련 유의사항 1</span></div>
           </div>
         </div>
         <div class="section-body">
@@ -928,32 +927,28 @@
   <article class="info-panel is-accent">
     <div class="info-panel-head">
       <h3 class="info-panel-title">Agentic Toolkit Installer를 통한 설치</h3>
-      <span class="count-chip">6건</span>
+      <span class="count-chip">5건</span>
     </div>
     <div class="info-panel-body">
       <div class="item-grid">
         <article class="info-card">
-          <p class="info-card-title">setupAgenticToolkit 사용 중단</p>
-          <p class="info-card-text">setupAgenticToolkit 설치 프로그램(agenticToolkitInstaller.mltbx)은 사용 중단되었고 더 이상 배포되지 않습니다. Agentic Toolkit Installer로 설치, 업데이트, 구성을 수행하며 이전 설치는 자동으로 제거됩니다.</p>
+          <p class="info-card-title">setupAgenticToolkit 설치 프로그램 deprecated</p>
+          <p class="info-card-text">setupAgenticToolkit 설치 프로그램(agenticToolkitInstaller.mltbx)은 더 이상 릴리스되지 않습니다. Agentic Toolkit Installer로 Simulink Agentic Toolkit을 설치·업데이트·구성하며, 이전 설치는 자동으로 제거됩니다.</p>
         </article>
         <article class="info-card">
-          <p class="info-card-title">satk_initialize 불필요</p>
-          <p class="info-card-text">더 이상 MATLAB 세션마다 satk_initialize를 실행할 필요가 없습니다. 설치 후 툴킷이 MATLAB 경로에 포함됩니다.</p>
+          <p class="info-card-title">satk_initialize 매 세션 실행 불필요</p>
+          <p class="info-card-text">MATLAB 세션마다 satk_initialize를 실행할 필요가 없으며, 설치 후 툴킷이 MATLAB 경로에 포함됩니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">새 함수 satk_doctor</p>
-          <p class="info-card-text">MATLAB에서 설치 상태를 확인하려면 새로 추가된 satk_doctor 함수를 사용합니다.</p>
+          <p class="info-card-text">MATLAB에서 설치 상태를 확인할 수 있는 satk_doctor 함수가 추가되었습니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">이전 설치에서 마이그레이션</p>
-          <p class="info-card-text">startup.m에서 satk_initialize와 ~/.matlab/agentic-toolkits/simulink에 대한 addpath를 제거하고, validate_installation을 satk_doctor로 교체하세요.</p>
+          <p class="info-card-text">startup.m에서 satk_initialize와 ~/.matlab/agentic-toolkits/simulink에 대한 addpath를 제거하고, validate_installation을 satk_doctor로 교체하세요. satk_initialize와 validate_installation은 deprecated 되었으며 향후 릴리스에서 제거됩니다. Installer로 설치하면 validate_installation은 포함되지 않습니다.</p>
         </article>
         <article class="info-card">
-          <p class="info-card-title">satk_initialize·validate_installation 사용 중단</p>
-          <p class="info-card-text">두 함수는 사용 중단되었으며 이후 릴리스에서 제거됩니다. Installer로 설치하면 validate_installation은 포함되지 않습니다.</p>
-        </article>
-        <article class="info-card">
-          <p class="info-card-title">지원 종료 에이전트</p>
+          <p class="info-card-title">지원 종료</p>
           <p class="info-card-text">Gemini CLI와 Sourcegraph Amp는 더 이상 지원되지 않습니다.</p>
         </article>
       </div>
@@ -978,8 +973,8 @@
     </div>
     <div class="info-panel-body">
       <div class="info-card emphasis">
-        <p class="info-card-title">라이브러리 지식 베이스</p>
-        <p class="info-card-text">이제 OKF 형식을 사용합니다. satk.Configuration 함수로 KB 페이지를 나열, 읽기, 추가, 갱신, 이름 변경, 삭제하고, 블록 설명과 카테고리를 관리하며, KB를 lint, pack, 시각화할 수 있습니다.</p>
+        <p class="info-card-title">라이브러리 지식 베이스(Library knowledge base)</p>
+        <p class="info-card-text">이제 OKF 형식을 사용합니다. satk.Configuration 함수로 KB 페이지를 나열·읽기·추가·업데이트·이름 변경·삭제하고, 블록 설명과 카테고리를 관리하며, KB를 lint·pack·시각화할 수 있습니다.</p>
       </div>
     </div>
   </article>
@@ -991,7 +986,7 @@
     <div class="info-panel-body">
       <div class="info-card emphasis">
         <p class="info-card-title">라이브러리 지식 베이스 마이그레이션</p>
-        <p class="info-card-text">기존 .satk/library-kg 폴더는 첫 쓰기 시 OKF 레이아웃으로 마이그레이션되며, common-block 표시는 더 이상 사용되지 않습니다.</p>
+        <p class="info-card-text">기존 .satk/library-kg 폴더는 첫 쓰기 시 OKF 레이아웃으로 마이그레이션되며, 일반 블록(common-block) 표시는 더 이상 사용되지 않습니다.</p>
       </div>
     </div>
   </article>
@@ -999,7 +994,7 @@
     <div class="table-title">
       <strong>참고 링크</strong>
       <div class="link-row">
-        <a class="button-link" href="https://github.com/matlab/simulink-agentic-toolkit/compare/SATK-2026.11.c...SATK-2026.11.d" target="_blank" rel="noopener noreferrer">SATK-2026.11.c → SATK-2026.11.d 비교 보기</a>
+        <a class="button-link" href="https://github.com/matlab/simulink-agentic-toolkit/compare/SATK-2026.11.c...SATK-2026.11.d" target="_blank" rel="noopener noreferrer">SATK-2026.11.c…SATK-2026.11.d 비교 보기</a>
         <a class="button-link" href="https://github.com/matlab/simulink-agentic-toolkit" target="_blank" rel="noopener noreferrer">저장소 바로가기</a>
       </div>
     </div>
@@ -1016,7 +1011,7 @@
               <p class="section-kicker">MATLAB Agentic Toolkit</p>
               <h2 id="matlab-title">matlab-agentic-toolkit <span class="version">MATK-2026.11.b</span></h2>
             </div>
-            <div class="section-counts" aria-label="matlab-agentic-toolkit 요약"><span class="count-chip">Installer 개선 1</span><span class="count-chip">새로운 스킬 3</span><span class="count-chip">개선된 스킬 5</span><span class="count-chip">호환성 유의사항 2</span><span class="count-chip">버그 수정 1</span></div>
+            <div class="section-counts" aria-label="matlab-agentic-toolkit 요약"><span class="count-chip">Agentic Toolkit Installer 1</span><span class="count-chip">새로운 스킬 3</span><span class="count-chip">스킬 개선 5</span><span class="count-chip">호환성 관련 유의사항 2</span><span class="count-chip">버그 수정 1</span></div>
           </div>
         </div>
         <div class="section-body">
@@ -1028,25 +1023,25 @@
     </div>
     <div class="info-panel-body">
       <div class="info-card emphasis">
-        <p class="info-card-title">GitHub Copilot in Visual Studio Code 지원</p>
-        <p class="info-card-text">이제 Agentic Toolkit Installer로 GitHub Copilot in Visual Studio Code용 MATLAB Agentic Toolkit을 설정할 수 있습니다.</p>
+        <p class="info-card-title">Visual Studio Code용 GitHub Copilot 지원</p>
+        <p class="info-card-text">Agentic Toolkit Installer로 Visual Studio Code의 GitHub Copilot용 MATLAB Agentic Toolkit을 설정할 수 있습니다.</p>
       </div>
     </div>
   </article>
   <article class="info-panel">
     <div class="info-panel-head">
-      <h3 class="info-panel-title">기존 스킬 그룹의 새 스킬</h3>
+      <h3 class="info-panel-title">기존 스킬 그룹의 새로운 스킬</h3>
       <span class="count-chip">3건</span>
     </div>
     <div class="info-panel-body">
       <div class="item-grid">
         <article class="info-card">
           <p class="info-card-title">Computational Finance — matlab-specify-ssm</p>
-          <p class="info-card-text">이미지 또는 텍스트의 상태공간 방정식을 Econometrics Toolbox™의 ssm 객체로 변환합니다.</p>
+          <p class="info-card-text">이미지나 텍스트의 상태공간 방정식을 Econometrics Toolbox™ ssm 객체로 변환합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">Radar — matlab-design-scenario</p>
-          <p class="info-card-text">지형, 건물, 액터가 포함된 3D 지리 시나리오를 설계, 시뮬레이션, 분석합니다.</p>
+          <p class="info-card-text">지형, 건물, 액터가 포함된 3D 지리 시나리오를 설계·시뮬레이션·분석합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">Wireless Communications — matlab-simulate-6g-system</p>
@@ -1057,14 +1052,14 @@
   </article>
   <article class="info-panel">
     <div class="info-panel-head">
-      <h3 class="info-panel-title">개선된 스킬</h3>
+      <h3 class="info-panel-title">스킬 개선</h3>
       <span class="count-chip">5건</span>
     </div>
     <div class="info-panel-body">
       <div class="item-grid">
         <article class="info-card">
           <p class="info-card-title">matlab-classify-tabular-data</p>
-          <p class="info-card-text">이차 판별, 가우시안 SVM, 앙상블 모델의 하이퍼파라미터 최적화를 수정했습니다. 희소·불균형 데이터에서 통계적 비교가 유효하도록 하고, 학습 데이터에 없는 클래스나 열이 있는 테스트 세트를 처리하며, 최적화되었거나 재개된 모델과 일치하는 모델 및 재학습 스크립트를 저장합니다.</p>
+          <p class="info-card-text">이차 판별, 가우시안 SVM, 앙상블 모델의 하이퍼파라미터 최적화를 수정했습니다. 희소·불균형 데이터에서 통계 비교가 유효하도록 하고, 학습 데이터에 없는 클래스나 열이 있는 테스트 세트를 처리하며, 최적화/재개된 모델과 일치하는 모델 및 재학습 스크립트를 저장합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">matlab-generate-5g-waveform</p>
@@ -1072,7 +1067,7 @@
         </article>
         <article class="info-card">
           <p class="info-card-title">matlab-optimize-portfolio</p>
-          <p class="info-card-text">라운드 로트, 고정 수수료, 최소 거래 크기, 세금 규칙 등 Portfolio 객체로 표현할 수 없는 제약을 문제 기반 최적화 프레임워크로 공식화하여 처리합니다.</p>
+          <p class="info-card-text">라운드 로트, 고정 수수료, 최소 거래 크기, 세금 규칙처럼 Portfolio 객체로 표현할 수 없는 제약을 문제 기반 최적화 프레임워크로 정식화하여 처리합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">roadrunner-author-scenario</p>
@@ -1080,7 +1075,7 @@
         </article>
         <article class="info-card">
           <p class="info-card-title">roadrunner-build-rrhd-map</p>
-          <p class="info-card-text">RoadRunner HD Map 작성, Lanelet2 변환(다른 Lanelet2 방언 포함), 에셋 경로 확인, 맵 가져오기를 하나의 스킬로 통합했습니다.</p>
+          <p class="info-card-text">RoadRunner HD Map 작성, Lanelet2 변환(다른 Lanelet2 방언 포함), 검증된 에셋 경로 확인, 맵 가져오기를 하나의 스킬로 통합했습니다.</p>
         </article>
       </div>
     </div>
@@ -1091,9 +1086,15 @@
       <span class="count-chip">2건</span>
     </div>
     <div class="info-panel-body">
-      <div class="info-card emphasis">
-        <p class="info-card-title">스킬 2개 이름 변경 / 스킬 2개로 통합</p>
-        <p class="info-card-text">이름이 바뀌거나 통합된 스킬을 설치했다면 설치 프로그램을 다시 실행해 새 버전으로 전환하세요. 에이전트 지침 등에서 이전 스킬 이름을 수동 참조하는 부분도 갱신해야 합니다. RoadRunner 연결은 계속 roadrunner-manage-project가 제공합니다.</p>
+      <div class="item-grid">
+        <article class="info-card">
+          <p class="info-card-title">스킬 2개 이름 변경</p>
+          <p class="info-card-text">이전 스킬을 설치했다면 설치 프로그램을 다시 실행해 새 스킬로 전환하고, 에이전트 지침 등에서 이전 이름을 수동 참조한 경우 갱신해야 합니다.</p>
+        </article>
+        <article class="info-card">
+          <p class="info-card-title">스킬 2개로 통합</p>
+          <p class="info-card-text">개별 스킬을 설치했다면 설치 프로그램을 다시 실행해 통합 버전으로 전환하세요. RoadRunner 연결은 계속 roadrunner-manage-project가 제공합니다.</p>
+        </article>
       </div>
     </div>
   </article>
@@ -1115,7 +1116,7 @@
   <article class="info-panel">
     <div class="table-title">
       <strong>통합된 스킬</strong>
-      <span class="count-chip">2개</span>
+      <span class="count-chip">6개</span>
     </div>
     <div class="table-wrap" role="region" aria-label="통합된 스킬 표" tabindex="0">
       <table>
@@ -1135,8 +1136,8 @@
     <div class="info-panel-body">
       <div class="issue-grid">
         <article class="issue-card">
-          <p class="issue-title">matlab-fit-tire-model 예제 개선</p>
-          <p class="issue-copy">평균 종방향 슬립으로 순수 횡슬립 데이터를 선택하도록 예제를 개선했습니다.</p>
+          <p class="issue-title">matlab-fit-tire-model</p>
+          <p class="issue-copy">평균 종방향 슬립 기준으로 순수 횡슬립 데이터를 선택하도록 예제를 개선했습니다.</p>
         </article>
       </div>
     </div>
@@ -1153,26 +1154,14 @@
               <p class="section-kicker">Polyspace Agentic Toolkit</p>
               <h2 id="polyspace-title">polyspace-agentic-toolkit <span class="version">v2026.11.05</span></h2>
             </div>
-            <div class="section-counts" aria-label="polyspace-agentic-toolkit 요약"><span class="count-chip">Installer 대응 준비 1</span><span class="count-chip">개선된 스킬 4</span><span class="count-chip">호환성 유의사항 2</span></div>
+            <div class="section-counts" aria-label="polyspace-agentic-toolkit 요약"><span class="count-chip">스킬 개선 4</span><span class="count-chip">호환성 관련 유의사항 2</span></div>
           </div>
         </div>
         <div class="section-body">
           <div class="content-stack">
   <article class="info-panel is-accent">
     <div class="info-panel-head">
-      <h3 class="info-panel-title">릴리스 개요</h3>
-      <span class="count-chip">1건</span>
-    </div>
-    <div class="info-panel-body">
-      <div class="info-card emphasis">
-        <p class="info-card-title">Agentic Toolkit Installer 대응 준비</p>
-        <p class="info-card-text">이번 릴리스(2026.11.05)는 일부 Polyspace 제품만 설치한 경우를 포함하여 Polyspace Agentic Toolkit을 Agentic Toolkit Installer에서 사용할 수 있도록 준비합니다.</p>
-      </div>
-    </div>
-  </article>
-  <article class="info-panel">
-    <div class="info-panel-head">
-      <h3 class="info-panel-title">개선된 스킬</h3>
+      <h3 class="info-panel-title">스킬 개선</h3>
       <span class="count-chip">4건</span>
     </div>
     <div class="info-panel-body">
@@ -1183,7 +1172,7 @@
         </article>
         <article class="info-card">
           <p class="info-card-title">triage-orange-checks</p>
-          <p class="info-card-text">volatile 변수 등 더 다양한 종류의 orange 원인을 처리합니다.</p>
+          <p class="info-card-text">volatile 변수 등 더 다양한 종류의 orange 소스를 처리합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">polyspace-configure-checkers</p>
@@ -1204,25 +1193,25 @@
     <div class="info-panel-body">
       <div class="item-grid">
         <article class="info-card">
-          <p class="info-card-title">MCP 서버의 Polyspace 경로 결정 방식 변경</p>
-          <p class="info-card-text">--polyspace-root를 지정하지 않으면 MCP 서버는 PATH에서 처음 발견되는 Polyspace 설치를 사용합니다. 환경 변수 MW_MCP_SERVER_POLYSPACE_ROOT가 POLYSPACE_ROOT를 대체합니다.</p>
+          <p class="info-card-title">Polyspace 루트 결정 방식 변경</p>
+          <p class="info-card-text">--polyspace-root를 지정하지 않으면 MCP 서버는 PATH의 첫 번째 Polyspace 설치를 사용합니다. 환경 변수 MW_MCP_SERVER_POLYSPACE_ROOT가 POLYSPACE_ROOT를 대체합니다.</p>
         </article>
         <article class="info-card">
-          <p class="info-card-title">Claude Code 플러그인의 polyspace-static-core</p>
-          <p class="info-card-text">Agentic Toolkit Installer 도입을 앞두고, Claude Code 플러그인은 더 이상 polyspace-static-core를 자동으로 설치하지 않습니다. 플러그인을 수동으로 설치하는 경우 이것도 함께 설치해야 합니다.</p>
+          <p class="info-card-title">Claude Code 플러그인 변경</p>
+          <p class="info-card-text">Agentic Toolkit Installer 지원을 대비하여 Claude Code 플러그인이 polyspace-static-core를 더 이상 자동으로 설치하지 않습니다. 플러그인을 수동 설치하는 경우 이것도 함께 설치해야 합니다.</p>
         </article>
       </div>
     </div>
   </article>
   <article class="info-panel">
     <div class="info-panel-head">
-      <h3 class="info-panel-title">업데이트 방법</h3>
+      <h3 class="info-panel-title">릴리스 개요</h3>
       <span class="count-chip">1건</span>
     </div>
     <div class="info-panel-body">
       <div class="info-card emphasis">
-        <p class="info-card-title">설치된 스킬 갱신</p>
-        <p class="info-card-text">설치된 스킬을 업데이트하려면 설정을 다시 실행하세요 ("Set up the Polyspace Agentic Toolkit").</p>
+        <p class="info-card-title">Agentic Toolkit Installer 대비</p>
+        <p class="info-card-text">이번 릴리스(2026.11.05)는 일부 Polyspace 제품만 설치하는 경우를 포함하여 Polyspace Agentic Toolkit을 Agentic Toolkit Installer에 맞게 준비합니다. 설치된 스킬을 업데이트하려면 설정("Set up the Polyspace Agentic Toolkit")을 다시 실행하세요.</p>
       </div>
     </div>
   </article>
