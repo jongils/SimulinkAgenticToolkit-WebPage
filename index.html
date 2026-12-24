@@ -812,19 +812,19 @@
 
   <section class="intro" aria-labelledby="page-title">
     <div class="intro-inner">
-      <p class="eyebrow">BUILD 2026-12-17</p>
+      <p class="eyebrow">BUILD 2026-12-23</p>
       <h1 id="page-title"><span class="title-line">Agentic Engineering</span> <span class="title-line">Newsletter</span></h1>
       <p class="tagline"><span>MATLAB &amp; Simulink Agentic Toolkit이</span> <span>전하는 최신 소식</span></p>
-      <div class="build-badge">BUILD 2026-12-17</div>
+      <div class="build-badge">BUILD 2026-12-23</div>
       <div class="release-grid" aria-label="릴리스 요약">
         <article class="release-card">
   <p class="release-card-title">matlab-mcp-server</p>
   <div class="release-card-meta">
-    <span class="release-pill">v0.17.0</span>
+    <span class="release-pill">v0.18.0</span>
   </div>
   <ul class="release-card-list">
-    <li>개선 사항 1</li>
-    <li>버그 수정 1</li>
+    <li>개선 사항 2</li>
+    <li>버그 수정 3</li>
   </ul>
 </article>
 
@@ -834,9 +834,9 @@
     <span class="release-pill">SATK-2026.12.c</span>
   </div>
   <ul class="release-card-list">
-    <li>Installer 기반 설치 전환 1</li>
+    <li>설치 방식 변경 (Agentic Toolkit Installer)</li>
     <li>새로운 스킬 3</li>
-    <li>개선된 스킬 및 도구 2</li>
+    <li>스킬 및 도구 개선 2</li>
     <li>호환성 유의사항 3</li>
     <li>버그 수정 4</li>
   </ul>
@@ -886,9 +886,9 @@
           <div class="section-head-row">
             <div>
               <p class="section-kicker">MATLAB MCP Server</p>
-              <h2 id="mcp-title">matlab-mcp-server <span class="version">v0.17.0</span></h2>
+              <h2 id="mcp-title">matlab-mcp-server <span class="version">v0.18.0</span></h2>
             </div>
-            <div class="section-counts" aria-label="matlab-mcp-server 요약"><span class="count-chip">개선 사항 1</span><span class="count-chip">버그 수정 1</span></div>
+            <div class="section-counts" aria-label="matlab-mcp-server 요약"><span class="count-chip">개선 사항 2</span><span class="count-chip">버그 수정 3</span></div>
           </div>
         </div>
         <div class="section-body">
@@ -896,25 +896,39 @@
   <article class="info-panel is-accent">
     <div class="info-panel-head">
       <h3 class="info-panel-title">개선 사항</h3>
-      <span class="count-chip">1건</span>
+      <span class="count-chip">2건</span>
     </div>
     <div class="info-panel-body">
-      <div class="info-card emphasis">
-        <p class="info-card-title">향후 기능 지원 추가</p>
-        <p class="info-card-text">향후 제공될 기능(upcoming features)을 지원하기 위한 기반이 추가되었습니다.</p>
+      <div class="item-grid">
+        <article class="info-card">
+          <p class="info-card-title">npm 패키지 추가</p>
+          <p class="info-card-text">matlab-mcp-server를 npm 패키지로도 사용할 수 있게 되었습니다.</p>
+        </article>
+        <article class="info-card">
+          <p class="info-card-title">기존 세션 모드의 오류 제거</p>
+          <p class="info-card-text"><code>--matlab-session-mode=existing</code>와 함께 MATLAB 세션 인자를 지정해도 더 이상 오류가 발생하지 않습니다.</p>
+        </article>
       </div>
     </div>
   </article>
   <article class="info-panel">
     <div class="info-panel-head">
       <h3 class="info-panel-title">버그 수정</h3>
-      <span class="count-chip">1건</span>
+      <span class="count-chip">3건</span>
     </div>
     <div class="info-panel-body">
       <div class="issue-grid">
         <article class="issue-card">
-          <p class="issue-title">MATLAB 세션 ID 읽기 방식 수정</p>
-          <p class="issue-copy">MATLAB에 연결할 때 MATLAB 세션 ID를 읽어 오는 방식이 수정되었습니다.</p>
+          <p class="issue-title">여러 서버 동시 시작 시 다른 세션의 코드 실행</p>
+          <p class="issue-copy">#130: <code>--matlab-session-mode=new</code>에서 여러 서버가 동시에 MATLAB을 시작할 때 evaluate_matlab_code가 다른 세션의 코드를 실행하던 문제를 수정했습니다.</p>
+        </article>
+        <article class="issue-card">
+          <p class="issue-title">Windows junction을 통한 MATLAB 탐색</p>
+          <p class="issue-copy">경로상의 MATLAB을 Windows junction을 통해서도 찾을 수 있도록 수정했습니다.</p>
+        </article>
+        <article class="issue-card">
+          <p class="issue-title">Go 버전 업데이트</p>
+          <p class="issue-copy">알려진 보안 취약점(CVE)을 해결하기 위해 Go 버전을 업데이트했습니다.</p>
         </article>
       </div>
     </div>
@@ -931,7 +945,7 @@
               <p class="section-kicker">Simulink Agentic Toolkit</p>
               <h2 id="simulink-title">simulink-agentic-toolkit <span class="version">SATK-2026.12.c</span></h2>
             </div>
-            <div class="section-counts" aria-label="simulink-agentic-toolkit 요약"><span class="count-chip">Installer 기반 설치 전환 1</span><span class="count-chip">새로운 스킬 3</span><span class="count-chip">개선된 스킬 및 도구 2</span><span class="count-chip">호환성 유의사항 3</span><span class="count-chip">버그 수정 4</span></div>
+            <div class="section-counts" aria-label="simulink-agentic-toolkit 요약"><span class="count-chip">설치 방식 변경 (Agentic Toolkit Installer)</span><span class="count-chip">새로운 스킬 3</span><span class="count-chip">스킬 및 도구 개선 2</span><span class="count-chip">호환성 유의사항 3</span><span class="count-chip">버그 수정 4</span></div>
           </div>
         </div>
         <div class="section-body">
@@ -945,23 +959,23 @@
       <div class="item-grid">
         <article class="info-card">
           <p class="info-card-title">setupAgenticToolkit 설치 프로그램 deprecated</p>
-          <p class="info-card-text"><code>agenticToolkitInstaller.mltbx</code>는 더 이상 배포되지 않습니다. Agentic Toolkit Installer로 설치·업데이트·구성하며, 이전 설치는 자동으로 제거됩니다.</p>
+          <p class="info-card-text"><code>agenticToolkitInstaller.mltbx</code>는 더 이상 릴리스되지 않습니다. Agentic Toolkit Installer로 설치·업데이트·구성하며, 이전 설치는 자동으로 제거됩니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">satk_initialize 불필요, satk_doctor 추가</p>
-          <p class="info-card-text">설치 후 툴킷이 MATLAB 경로에 포함되므로 세션마다 <code>satk_initialize</code>를 실행할 필요가 없습니다. 설치 확인에는 새 <code>satk_doctor</code> 함수를 사용합니다.</p>
+          <p class="info-card-text">설치 후 툴킷이 MATLAB 경로에 포함되어 세션마다 <code>satk_initialize</code>를 실행할 필요가 없습니다. 설치 확인에는 새 <code>satk_doctor</code> 함수를 사용합니다.</p>
         </article>
         <article class="info-card">
-          <p class="info-card-title">이전 설치에서 마이그레이션</p>
-          <p class="info-card-text"><code>startup.m</code>에서 <code>satk_initialize</code>와 <code>~/.matlab/agentic-toolkits/simulink</code>에 대한 <code>addpath</code>를 제거하고, <code>validate_installation</code>을 <code>satk_doctor</code>로 교체합니다. 두 함수는 deprecated 되었으며 향후 릴리즈에서 제거되고, Installer 설치본에는 <code>validate_installation</code>이 포함되지 않습니다.</p>
+          <p class="info-card-title">마이그레이션 방법</p>
+          <p class="info-card-text"><code>startup.m</code>에서 <code>satk_initialize</code>와 <code>~/.matlab/agentic-toolkits/simulink</code>에 대한 <code>addpath</code>를 제거하고 <code>validate_installation</code>을 <code>satk_doctor</code>로 교체합니다. 두 구 함수는 deprecated이며 향후 제거됩니다.</p>
         </article>
         <article class="info-card">
-          <p class="info-card-title">지원 에이전트 구성</p>
-          <p class="info-card-text">Installer는 Claude Code, GitHub Copilot, OpenAI Codex, OpenCode를 구성합니다. 그 외 에이전트는 새 Manual Coding Agent Setup 문서를 따라 수동 구성합니다.</p>
+          <p class="info-card-title">지원 에이전트</p>
+          <p class="info-card-text">설치 프로그램은 Claude Code, GitHub Copilot, OpenAI Codex, OpenCode를 구성합니다. Gemini CLI와 Sourcegraph Amp는 더 이상 구성하지 않으므로 Manual Coding Agent Setup 문서에 따라 수동으로 설정해야 합니다.</p>
         </article>
         <article class="info-card">
-          <p class="info-card-title">Gemini CLI, Sourcegraph Amp 자동 구성 중단</p>
-          <p class="info-card-text">Installer가 더 이상 Gemini CLI와 Sourcegraph Amp를 구성하지 않으므로, 이 에이전트는 Manual Coding Agent Setup 지침에 따라 수동으로 구성해야 합니다.</p>
+          <p class="info-card-title">OpenCode 설치 지원</p>
+          <p class="info-card-text">Agentic Toolkit Installer가 OpenCode용 툴킷도 설치합니다.</p>
         </article>
       </div>
     </div>
@@ -975,7 +989,7 @@
       <div class="item-grid">
         <article class="info-card">
           <p class="info-card-title">simulink-author-audit-mask</p>
-          <p class="info-card-text">파라미터, 대화상자, 콜백, 초기화, 제약 조건, 코드 생성 튜너빌리티를 포함해 Simulink 마스크를 생성·수정·감사·디버깅합니다.</p>
+          <p class="info-card-text">파라미터, 대화상자, 콜백, 초기화, 제약 조건, 코드 생성 튜너빌리티를 포함한 Simulink 마스크를 생성·수정·감사·디버깅합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">simulink-author-test-inputs</p>
@@ -983,7 +997,7 @@
         </article>
         <article class="info-card">
           <p class="info-card-title">simulink-code-inspector-reduce-model</p>
-          <p class="info-card-text">Simulink 모델을 Simulink Code Inspector 실패를 재현하는 최소 모델로 축소합니다. Simulink Code Inspector, Embedded Coder, Simulink Coder, MATLAB Coder가 필요합니다.</p>
+          <p class="info-card-text">Simulink 모델을 Simulink Code Inspector 실패 재현용 최소 모델로 축소합니다. Simulink Code Inspector, Embedded Coder, Simulink Coder, MATLAB Coder가 필요합니다.</p>
         </article>
       </div>
     </div>
@@ -997,11 +1011,11 @@
       <div class="item-grid">
         <article class="info-card">
           <p class="info-card-title">model_edit</p>
-          <p class="info-card-text">자동 레이아웃이 정렬된 블록 열을 함께 유지하고, 상태 블록을 통과하는 루프를 왼쪽에서 오른쪽으로 그립니다.</p>
+          <p class="info-card-text">자동 레이아웃이 정렬된 블록 열을 함께 유지하고, 상태 블록을 거치는 루프를 왼쪽에서 오른쪽으로 그립니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">satk_doctor</p>
-          <p class="info-card-text">툴킷 버전과 MCP 서버 바이너리의 위치 및 버전(사용자 지정 <code>--app-data</code> 설치 포함)을 보고합니다.</p>
+          <p class="info-card-text">툴킷 버전과 MCP 서버 바이너리의 위치·버전(사용자 지정 <code>--app-data</code> 설치 포함)을 보고합니다.</p>
         </article>
       </div>
     </div>
@@ -1014,16 +1028,16 @@
     <div class="info-panel-body">
       <div class="item-grid">
         <article class="info-card">
-          <p class="info-card-title">model_edit — Stateflow configure 동작 변경</p>
+          <p class="info-card-title">model_edit — Stateflow configure</p>
           <p class="info-card-text">유효한 속성 변경은 유지하고 부분 성공을 보고합니다. 완전히 실패한 속성 쓰기는 <code>OPERATION_FAILED</code> 대신 <code>PARAM_VALUE_INVALID</code> 또는 <code>PARAM_NOT_FOUND</code>를 반환합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">model_read / model_edit — Subsystem Reference</p>
-          <p class="info-card-text"><code>model_read</code>가 Subsystem Reference 인스턴스 내부 블록을 더 이상 나열하지 않고 <code>model_edit</code>는 편집을 거부합니다. 해당 블록은 참조된 서브시스템 파일을 직접 열어 작업합니다.</p>
+          <p class="info-card-text"><code>model_read</code>는 Subsystem Reference 인스턴스 내부 블록을 나열하지 않고 <code>model_edit</code>는 편집을 거부합니다. 해당 블록은 참조된 서브시스템 파일을 직접 열어 작업하세요.</p>
         </article>
         <article class="info-card">
-          <p class="info-card-title">model_overview — Stateflow 상태 식별자</p>
-          <p class="info-card-text">식별자가 <code>sf_N:M</code> 형식을 사용합니다. 계층적 상태로 드릴다운할 때 이 식별자를 scope로 사용합니다.</p>
+          <p class="info-card-title">model_overview — Stateflow 식별자</p>
+          <p class="info-card-text">Stateflow 상태 식별자가 <code>sf_N:M</code> 형식을 사용합니다. 계층적 상태로 drill-down 할 때 이 식별자를 scope로 사용합니다.</p>
         </article>
       </div>
     </div>
@@ -1037,32 +1051,20 @@
       <div class="issue-grid">
         <article class="issue-card">
           <p class="issue-title">model_edit</p>
-          <p class="issue-copy">Stateflow connect 실패 후의 정리 동작을 수정하고, 참조된 서브시스템 파일이 조용히 변경되는 문제를 막았습니다(호환성 유의사항 참고).</p>
+          <p class="issue-copy">실패한 Stateflow connect 이후의 정리 동작을 수정하고, 참조된 서브시스템 파일이 조용히 변경되던 문제를 막았습니다.</p>
         </article>
         <article class="issue-card">
           <p class="issue-title">model_overview</p>
-          <p class="issue-copy">계층적 상태를 scope로 사용할 수 있도록 Stateflow 상태 식별자를 수정했습니다(호환성 유의사항 참고).</p>
+          <p class="issue-copy">계층적 상태를 scope로 사용할 수 있도록 Stateflow 상태 식별자를 수정했습니다.</p>
         </article>
         <article class="issue-card">
           <p class="issue-title">model_query_params</p>
-          <p class="issue-copy">차트와 상태가 소유한 Stateflow 데이터 조회를 수정했고, R2026b 이전에 저장된 모델 중 Configurable Subsystem 블록이 있는 경우의 MATLAB 크래시를 수정했습니다.</p>
+          <p class="issue-copy">차트와 상태가 소유한 Stateflow 데이터 쿼리를 수정했고, R2026b 이전에 저장된 Configurable Subsystem 블록 포함 모델에서의 MATLAB 크래시를 수정했습니다.</p>
         </article>
         <article class="issue-card">
           <p class="issue-title">model_read</p>
-          <p class="issue-copy">Configurable Subsystem 관련 MATLAB 크래시, 포트 ID 불일치, 누락된 주석 처리 블록 및 라벨 없는 truth-table 행, 끊어진 Stateflow 전이, 중첩 블록 scope 지정 문제를 수정했습니다.</p>
+          <p class="issue-copy">R2026b 이전 저장 모델의 Configurable Subsystem 블록으로 인한 MATLAB 크래시, 포트 ID 불일치, 누락된 주석 처리 블록 및 라벨 없는 truth-table 행, 끊어진 Stateflow 전이, 중첩 블록 scope 지정 문제를 수정했습니다.</p>
         </article>
-      </div>
-    </div>
-  </article>
-  <article class="info-panel">
-    <div class="info-panel-head">
-      <h3 class="info-panel-title">기타 변경</h3>
-      <span class="count-chip">1건</span>
-    </div>
-    <div class="info-panel-body">
-      <div class="info-card emphasis">
-        <p class="info-card-title">Agentic Toolkit Installer — OpenCode 지원</p>
-        <p class="info-card-text">다른 지원 에이전트와 더불어 OpenCode용 툴킷 설치를 지원합니다.</p>
       </div>
     </div>
   </article>
@@ -1070,7 +1072,7 @@
     <div class="table-title">
       <strong>참고 링크</strong>
       <div class="link-row">
-        <a class="button-link" href="https://github.com/matlab/simulink-agentic-toolkit/compare/SATK-2026.12.b...SATK-2026.12.c" target="_blank" rel="noopener noreferrer">SATK-2026.12.b → SATK-2026.12.c 비교 보기</a>
+        <a class="button-link" href="https://github.com/matlab/simulink-agentic-toolkit/compare/SATK-2026.12.b...SATK-2026.12.c" target="_blank" rel="noopener noreferrer">SATK-2026.12.b...SATK-2026.12.c 비교 보기</a>
         <a class="button-link" href="https://github.com/matlab/simulink-agentic-toolkit" target="_blank" rel="noopener noreferrer">저장소 바로가기</a>
       </div>
     </div>
@@ -1100,7 +1102,7 @@
     <div class="info-panel-body">
       <div class="info-card emphasis">
         <p class="info-card-title">Wireless Communications — matlab-receive-gnss-signal</p>
-        <p class="info-card-text">신호로부터 포착(acquisition), 추적, 디코딩, 위치 계산을 수행하는 GNSS 수신기를 구축합니다.</p>
+        <p class="info-card-text">신호를 포착·추적·디코딩하고 위치를 산출하는 GNSS 수신기를 구축합니다.</p>
       </div>
     </div>
   </article>
@@ -1113,23 +1115,23 @@
       <div class="item-grid">
         <article class="info-card">
           <p class="info-card-title">matlab-use-symbolic-math</p>
-          <p class="info-card-text">와일드카드를 이용한 패턴 치환, 미분대수방정식(DAE), 점화식, 수식 팽창(expression swell) 방지 가이드를 추가했고, 물리 상수·심볼릭 행렬·상태 공간 모델에서 흔한 실수를 피하도록 돕습니다.</p>
+          <p class="info-card-text">와일드카드 패턴 치환, 미분대수방정식, 점화식, expression swell 회피 가이드를 추가했고, 물리 상수·심볼릭 행렬·상태 공간 모델의 흔한 함정을 피하도록 돕습니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">matlab-solve-optimization</p>
-          <p class="info-card-text">R2026b 지원을 추가했습니다: <code>findiis</code> 함수를 이용한 비가능성 진단, <code>UseParallel</code> 옵션 값 갱신, <code>quadprog</code>와 <code>fmincon</code>으로 확장된 <code>MaxTime</code> 옵션, Global Optimization Toolbox와 Optimization Toolbox 모두에서 duration 값을 받도록 갱신된 <code>MaxTime</code>.</p>
+          <p class="info-card-text">R2026b 지원을 추가했습니다: <code>findiis</code>를 이용한 infeasibility 진단, <code>UseParallel</code> 옵션 값 갱신, <code>quadprog</code>·<code>fmincon</code>으로 <code>MaxTime</code> 확장, Global Optimization Toolbox 및 Optimization Toolbox에서 <code>MaxTime</code>이 duration 값을 받도록 갱신.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">matlab-deploy-ai-model</p>
-          <p class="info-card-text">코드 생성 후 <code>dlnetwork</code> 파라미터를 실행 중 또는 재시작으로 갱신하는 방법과, 레이어를 갱신 가능하게 만드는 방법에 대한 가이드를 추가했습니다.</p>
+          <p class="info-card-text">코드 생성 후 <code>dlnetwork</code> 파라미터를 실행 중 또는 재시작으로 갱신하는 방법과 레이어를 updatable로 만드는 방법에 대한 가이드를 추가했습니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">matlab-generate-5g-waveform</p>
-          <p class="info-card-text">NTN 테스트 모델 및 참조 채널(R2026b 이상), NR 사이드링크 파형(S-SSB, PSFCH는 R2026b 이상), 하향링크 캐리어 병합, SIB1 초기 접속, PRACH 파형 지원을 추가했습니다. 보이지 않는 속성은 추측하지 않고 객체의 속성과 도움말을 확인하며, 5G Toolbox 예제 기반 파형은 예제 설정 없이 스크립트를 실행할 수 있게 합니다.</p>
+          <p class="info-card-text">NTN 테스트 모델 및 참조 채널(R2026b 이상), NR sidelink 파형(S-SSB, PSFCH는 R2026b 이상), 하향링크 캐리어 어그리게이션, SIB1 초기 접속, PRACH 파형을 지원합니다. 보이지 않는 속성은 추측하지 않고 객체 속성과 도움말을 확인하며, 5G Toolbox 예제 기반 파형은 예제 설정 없이 스크립트가 실행되도록 합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">matlab-design-ofdm-system</p>
-          <p class="info-card-text">공간 다중화, SVD 및 블록 대각화(MU-MIMO) 프리코딩, ZF/MMSE MIMO 등화를 포함한 MIMO-OFDM 지원을 추가했습니다.</p>
+          <p class="info-card-text">공간 다중화, SVD 및 블록 대각화(MU-MIMO) 프리코딩, ZF/MMSE MIMO 등화를 포함한 MIMO-OFDM을 지원합니다.</p>
         </article>
       </div>
     </div>
@@ -1141,8 +1143,8 @@
     </div>
     <div class="info-panel-body">
       <div class="info-card emphasis">
-        <p class="info-card-title">matk-matlab-core.mltbx → matlab-agentic-toolkit.mltbx 이름 변경</p>
-        <p class="info-card-text"><code>proxy.yaml</code>을 사용하는 경우 <code>matlab-packages</code> 아래의 <code>name: matk-matlab-core</code>를 <code>name: matlab-agentic-toolkit</code>으로 바꾸고 <code>source</code>를 <code>matlab-agentic-toolkit.mltbx</code>로 지정해야 합니다. 업데이트 후 MATLAB에 새 툴박스(0.1.1) 또는 이전의 "MATLAB Agentic Toolkit: MATLAB Core Tools"(0.1.0)가 표시될 수 있으나 기능 차이는 없으며, 외관상 문제는 설치 도구의 uninstall 명령 실행 후 다시 install 하면 해결됩니다.</p>
+        <p class="info-card-title">패키지 이름 변경: matk-matlab-core.mltbx → matlab-agentic-toolkit.mltbx</p>
+        <p class="info-card-text"><code>proxy.yaml</code>을 사용한다면 <code>matlab-packages</code> 아래 <code>name: matk-matlab-core</code>를 <code>name: matlab-agentic-toolkit</code>으로 바꾸고 <code>source</code>를 <code>matlab-agentic-toolkit.mltbx</code>로 지정해야 합니다. 업데이트 후 MATLAB에 새 툴박스(0.1.1) 또는 이전 "MATLAB Agentic Toolkit: MATLAB Core Tools"(0.1.0)가 표시될 수 있으며 기능 차이는 없습니다. 외관상 문제는 설치 프로그램의 uninstall 후 다시 install 하면 해결됩니다.</p>
       </div>
     </div>
   </article>
@@ -1169,11 +1171,10 @@
       <span class="count-chip">4건</span>
     </div>
     <div class="info-panel-body">
-      <p class="info-card-text">이번 릴리즈는 Polyspace Agentic Toolkit을 Agentic Toolkit Installer에서 사용할 수 있도록 준비합니다. 일부 Polyspace 제품만 설치하는 경우도 포함됩니다.</p>
       <div class="item-grid">
         <article class="info-card">
           <p class="info-card-title">polyspace-agentic-toolkit-setup</p>
-          <p class="info-card-text">기본적으로 PATH를 통해 Polyspace 설치 위치를 찾습니다.</p>
+          <p class="info-card-text">기본적으로 PATH를 통해 Polyspace 설치를 찾습니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">triage-orange-checks</p>
@@ -1198,17 +1199,17 @@
     <div class="info-panel-body">
       <div class="item-grid">
         <article class="info-card">
-          <p class="info-card-title">MCP 서버의 Polyspace 설치 탐색 방식 변경</p>
-          <p class="info-card-text"><code>--polyspace-root</code>를 지정하지 않으면 MCP 서버가 <code>PATH</code>의 첫 번째 Polyspace 설치를 사용합니다. 환경 변수 <code>MW_MCP_SERVER_POLYSPACE_ROOT</code>가 <code>POLYSPACE_ROOT</code>를 대체합니다.</p>
+          <p class="info-card-title">Polyspace 설치 경로 결정 방식 변경</p>
+          <p class="info-card-text"><code>--polyspace-root</code>가 없으면 MCP 서버는 <code>PATH</code>의 첫 번째 Polyspace 설치를 사용합니다. 환경 변수 <code>MW_MCP_SERVER_POLYSPACE_ROOT</code>가 <code>POLYSPACE_ROOT</code>를 대체합니다.</p>
         </article>
         <article class="info-card">
           <p class="info-card-title">Claude Code 플러그인의 polyspace-static-core</p>
-          <p class="info-card-text">Agentic Toolkit Installer 도입을 앞두고, Claude Code 플러그인이 더 이상 <code>polyspace-static-core</code>를 자동 설치하지 않습니다. 플러그인을 직접 설치한다면 이것도 함께 설치해야 합니다.</p>
+          <p class="info-card-text">Agentic Toolkit Installer 지원을 앞두고, Claude Code 플러그인이 <code>polyspace-static-core</code>를 더 이상 자동으로 설치하지 않습니다. 플러그인을 수동 설치한다면 이것도 함께 설치하세요.</p>
         </article>
       </div>
       <div class="info-card emphasis">
-        <p class="info-card-title">설치된 스킬 업데이트</p>
-        <p class="info-card-text">설치된 스킬을 업데이트하려면 설정을 다시 실행합니다("Set up the Polyspace Agentic Toolkit").</p>
+        <p class="info-card-title">참고</p>
+        <p class="info-card-text">이번 릴리스는 Polyspace Agentic Toolkit을 Agentic Toolkit Installer에서 사용할 수 있도록 준비하며, 일부 Polyspace 제품만 설치한 경우도 포함합니다. 설치된 스킬을 업데이트하려면 설정("Set up the Polyspace Agentic Toolkit")을 다시 실행하세요.</p>
       </div>
     </div>
   </article>
@@ -1219,7 +1220,7 @@
     </main>
   </div>
 
-  <footer class="site-footer">Agentic Engineering Newsletter &middot; Build 2026-12-17</footer>
+  <footer class="site-footer">Agentic Engineering Newsletter &middot; Build 2026-12-23</footer>
 
   <script>
     const sectionLinks = Array.from(document.querySelectorAll('.side-nav a'));
